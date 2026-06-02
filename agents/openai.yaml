@@ -1,0 +1,8 @@
+interface:
+  display_name: "Scientific Plot Colors"
+  short_description: "Publication-ready scientific color palettes"
+  brand_color: "#2F6B9A"
+  default_prompt: "Use $scientific-plot-colors to choose publication-ready colors for my scientific figure."
+
+policy:
+  allow_implicit_invocation: true
